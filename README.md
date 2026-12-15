@@ -1,14 +1,18 @@
-# ARIA Communication – Desktop downloads
+# ARIA Communication – Downloads
 
 Download the latest version from the **[Releases page](https://github.com/mohsinkamran-tech-lead/aria-communication-download/releases/latest)**.
 
+**What's new in 0.2.7:** Full-screen incoming calls, softer ringtone, seen status synced, multilingual meeting notes.
+
 | Platform | File |
 |---|---|
-| Windows 10/11 (64-bit) | `ARIA-Communication-Setup-0.2.5.exe` |
-| macOS (Apple Silicon M1/M2/M3/M4 only) | `ARIA-Communication-0.2.5-arm64.dmg` |
+| Windows 10/11 (64-bit) | `ARIA-Communication-Setup-0.2.7.exe` |
+| macOS (Apple Silicon M1/M2/M3/M4 only) | `ARIA-Communication-0.2.7-arm64.dmg` |
+| Android (phone) | `ARIA-Communication-Android-build6.apk` |
+| iPhone | TestFlight (ARIA 0.1.0, build 14) |
 
 ## Windows
-1. Download and run `ARIA-Communication-Setup-0.2.5.exe`.
+1. Download and run `ARIA-Communication-Setup-0.2.7.exe`.
 2. If Windows SmartScreen shows "Windows protected your PC", click **More info**, then **Run anyway** (the installer is not code-signed yet).
 
 ## Mac (Apple Silicon only)
@@ -21,10 +25,19 @@ Download the latest version from the **[Releases page](https://github.com/mohsin
 
 Intel Macs are not supported.
 
-## SHA-256 checksums (v0.2.5)
+## Android
+1. On the phone, download `ARIA-Communication-Android-build6.apk` and open it.
+2. If Android asks, allow installing apps from your browser / file manager, then tap **Install** (it updates the existing ARIA app).
+3. Open ARIA once while signed in. On Android 14+, allow full-screen notifications when asked so incoming calls show full screen.
+
+## iPhone
+Open **TestFlight** and update ARIA to **0.1.0 (14)**.
+
+## SHA-256 checksums (v0.2.7)
 ```
-3be5dac13a44171ade99e136c3a32ba38203c07f96549544daac985206c39aed  ARIA-Communication-Setup-0.2.5.exe
-bef19ef3894222834dc98260e5575714cc637f2098fa8aba21c6ca828c8455cd  ARIA-Communication-0.2.5-arm64.dmg
+706c99f2a578062c15288718186cbf5cf269d1f6e781c9e989e1c7ab01eec3f6  ARIA-Communication-Setup-0.2.7.exe
+af54f9de79ff94cb011c2d27f9970f50c00b0331d555c0d635a5364b912004b7  ARIA-Communication-0.2.7-arm64.dmg
+fcb3c20dd566d999419789e33f0bd850afc0d55c175903d955dcabfbb7a3c59a  ARIA-Communication-Android-build6.apk
 ```
 
 You need an ARIA account to sign in to the app.
