@@ -2,17 +2,17 @@
 
 Download the latest version from the **[Releases page](https://github.com/mohsinkamran-tech-lead/aria-communication-download/releases/latest)**.
 
-**What's new in 0.2.7:** Full-screen incoming calls, softer ringtone, seen status synced, multilingual meeting notes.
+**What's new in 0.2.8:** Desktop redesigned to match the web app, new Home screen, and UI/UX fixes across light, dark, and Arabic.
 
 | Platform | File |
 |---|---|
-| Windows 10/11 (64-bit) | `ARIA-Communication-Setup-0.2.7.exe` |
-| macOS (Apple Silicon M1/M2/M3/M4 only) | `ARIA-Communication-0.2.7-arm64.dmg` |
+| Windows 10/11 (64-bit) | `ARIA-Communication-Setup-0.2.8.exe` |
+| macOS (Apple Silicon M1/M2/M3/M4 only) | `ARIA-Communication-0.2.8-arm64.dmg` |
 | Android (phone) | `ARIA-Communication-Android-build6.apk` |
 | iPhone | TestFlight (ARIA 0.1.0, build 14) |
 
 ## Windows
-1. Download and run `ARIA-Communication-Setup-0.2.7.exe`.
+1. Download and run `ARIA-Communication-Setup-0.2.8.exe`.
 2. If Windows SmartScreen shows "Windows protected your PC", click **More info**, then **Run anyway** (the installer is not code-signed yet).
 
 ## Mac (Apple Silicon only)
@@ -33,10 +33,10 @@ Intel Macs are not supported.
 ## iPhone
 Open **TestFlight** and update ARIA to **0.1.0 (14)**.
 
-## SHA-256 checksums (v0.2.7)
+## SHA-256 checksums (v0.2.8)
 ```
-706c99f2a578062c15288718186cbf5cf269d1f6e781c9e989e1c7ab01eec3f6  ARIA-Communication-Setup-0.2.7.exe
-af54f9de79ff94cb011c2d27f9970f50c00b0331d555c0d635a5364b912004b7  ARIA-Communication-0.2.7-arm64.dmg
+32cb69968bbab33149ba87ee13c5c74955a105ce666df7eb5378b240fd3c6fa1  ARIA-Communication-Setup-0.2.8.exe
+52b18427e12a1a333faca1d4011f471afa6e3677a119c1bfa9c16199fe3d6f65  ARIA-Communication-0.2.8-arm64.dmg
 fcb3c20dd566d999419789e33f0bd850afc0d55c175903d955dcabfbb7a3c59a  ARIA-Communication-Android-build6.apk
 ```
 
