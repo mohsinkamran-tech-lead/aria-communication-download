@@ -36,8 +36,8 @@ Open **TestFlight** and update ARIA to **0.2.0 (15)**, then reopen the app to pu
 
 ## SHA-256 checksums
 ```
-e98e3324c8836186c3e5739688ceeb085eff6c0e84b875652cfc9042c71947f3  ARIA-Communication-Setup-0.2.9.exe
-7c855b525fc386a4a6e24726146064cfc9d53982b4da19db43799713389de387  ARIA-Communication-0.2.9-arm64.dmg
+3f6ee602ddf6696db15f9fb23d6ea305ceec2de72b5254d353c21f4212da6c9c  ARIA-Communication-Setup-0.2.9.exe
+0eddaac786b5435118fa0e5c67750b6bf3b8d15128e7e57a45cb730565ba936c  ARIA-Communication-0.2.9-arm64.dmg
 741d226d7bee449a3c8eeeee6baeb97035ea73d4702ae3960f8ea6331e0059dc  ARIA-Communication-Android-build7.apk
 ```
 
